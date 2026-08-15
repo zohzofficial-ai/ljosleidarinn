@@ -5,6 +5,10 @@ Tilgangurinn er að sýna hvernig núverandi vörumerki Ljósleiðarans — blei
 liturinn, merkið, röddin — getur birst í mun þroskaðri og eftirminnilegri
 framsetningu.
 
+![Forsíðan í heild](preview-desktop.jpg)
+
+![Í síma](preview-mobile.jpg)
+
 **Keyrsla:** kyrrstæð síða, engin byggingarskref.
 
 ```
