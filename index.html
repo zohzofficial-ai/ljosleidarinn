@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ljósleiðarinn — Allt mögulegt mögulegt</title>
+<meta name="description" content="Ljósleiðarinn byggir upp og rekur stafræna innviði. Við erum tenging á milli fólks, atvinnulífs og tækifæra. Get ég tengst?">
+<meta name="theme-color" content="#F7F6F4">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/ljosleidarinn.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+
+<a class="skip-link" href="#adalefni">Beint í aðalefni</a>
+
+<!-- ══════════════════════════════════════ HAUS ══════════════════════════════════════ -->
+<div class="utility">
+  <div class="wrap utility__in">
+    <a class="utility__link" href="https://www.ljosleidarinn.is/tilkynna-slit/">Tilkynna slit</a>
+    <span class="utility__sep" aria-hidden="true"></span>
+    <a class="utility__link" href="tel:+3545167777">516 7777</a>
+    <span class="utility__dim">Opnunartími 9–16 virka daga</span>
+    <div class="utility__right">
+      <a class="utility__link" href="https://www.ljosleidarinn.is/en/" hreflang="en">EN</a>
+      <a class="utility__link utility__link--strong" href="https://thjonustuvefur.ljosleidarinn.is/">Þjónustuvefur</a>
+    </div>
+  </div>
+</div>
+
+<header class="head" id="haus">
+  <div class="wrap head__in">
+    <a class="head__logo" href="/" aria-label="Ljósleiðarinn — forsíða">
+      <img src="assets/img/logo-ljosleidarinn-pink.png" alt="Ljósleiðarinn" width="760" height="120">
+    </a>
+
+    <nav class="nav" aria-label="Aðalvalmynd">
+      <ul class="nav__list">
+        <li><a href="https://www.ljosleidarinn.is/heimili/">Heimili</a></li>
+        <li><a href="https://www.ljosleidarinn.is/fyrirtaeki/">Fyrirtæki</a></li>
+        <li><a href="https://www.ljosleidarinn.is/tiu-gig/">TÍU GÍG</a></li>
+        <li><a href="https://www.ljosleidarinn.is/thettbyli/">Þéttbýli</a></li>
+        <li><a href="https://www.ljosleidarinn.is/ertu-i-framkvaemdum/">Framkvæmdir</a></li>
+        <li><a href="https://www.ljosleidarinn.is/starfsemi-og-skipulag/">Um okkur</a></li>
+      </ul>
+    </nav>
+
+    <div class="head__actions">
+      <a class="btn btn--pink btn--sm" href="#tengst">
+        <span>Get ég tengst?</span>
+        <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="farsimavalmynd" aria-label="Opna valmynd">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobnav" id="farsimavalmynd" hidden>
+    <div class="wrap">
+      <ul class="mobnav__list">
+        <li><a href="https://www.ljosleidarinn.is/heimili/">Heimili</a></li>
+        <li><a href="https://www.ljosleidarinn.is/fyrirtaeki/">Fyrirtæki</a></li>
+        <li><a href="https://www.ljosleidarinn.is/tiu-gig/">TÍU GÍG</a></li>
+        <li><a href="https://www.ljosleidarinn.is/thettbyli/">Þéttbýli</a></li>
+        <li><a href="https://www.ljosleidarinn.is/ertu-i-framkvaemdum/">Framkvæmdir</a></li>
+        <li><a href="https://www.ljosleidarinn.is/starfsemi-og-skipulag/">Um okkur</a></li>
+        <li><a href="https://thjonustuvefur.ljosleidarinn.is/">Þjónustuvefur</a></li>
+        <li><a href="https://www.ljosleidarinn.is/en/" hreflang="en">EN</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="adalefni">
+
+<!-- ══════════════════════════════════ 01 — HERO ══════════════════════════════════ -->
+<section class="hero" id="hero" data-fibre-scene>
+  <div class="hero__fibre" data-fibre="hero" aria-hidden="true"></div>
+
+  <div class="wrap hero__in">
+    <div class="hero__content">
+      <p class="label hero__label" data-reveal="1">Ljósleiðarinn gerir</p>
+
+      <h1 class="hero__title" data-refract data-reveal="2">
+        <span class="refract-source">Allt mögulegt<br>mögulegt.</span>
+      </h1>
+
+      <div class="hero__lower">
+      <div>
+      <p class="hero__lede" data-reveal="3">
+        Ljósleiðarinn byggir upp og rekur stafræna innviði.
+        Við erum tenging á milli fólks, atvinnulífs og tækifæra.
+      </p>
+
+      <p class="hero__micro" data-reveal="5">
+        <span>Heimili</span><span>Fyrirtæki</span><span>Opinn ljósleiðari</span>
+      </p>
+      </div>
+
+      <!-- Get ég tengst? — meginaðgerð síðunnar, ekki falin í valmynd -->
+      <form class="check" id="tengst-hero" data-check novalidate data-reveal="4">
+        <h2 class="check__title"><label for="heimilisfang-hero">Get ég tengst?</label></h2>
+        <div class="check__row">
+          <div class="check__field">
+            <input
+              class="check__input"
+              id="heimilisfang-hero"
+              name="heimilisfang"
+              type="text"
+              autocomplete="street-address"
+              spellcheck="false"
+              placeholder="Sláðu inn götuheiti í nefnifalli og húsnúmer"
+              aria-describedby="tengst-hero-svar">
+            <span class="check__line" aria-hidden="true"><i></i></span>
+          </div>
+          <button class="btn btn--pink check__btn" type="submit">
+            <span>Athuga</span>
+            <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </button>
+        </div>
+        <p class="check__note" id="tengst-hero-svar" role="status" data-check-note></p>
+      </form>
+      </div>
+    </div>
+  </div>
+
+  <p class="hero__scroll" aria-hidden="true"><span>Þráðurinn</span></p>
+</section>
+
+<!-- ═══════════════════════════════ 02 — ÞRÁÐURINN ═══════════════════════════════ -->
+<section class="thread" id="thradurinn">
+  <div class="wrap">
+
+    <header class="sechead">
+      <p class="label">02 — Þráðurinn</p>
+      <h2 class="sechead__title">Þráður sem flytur<br>ótrúlega mikið.</h2>
+      <p class="sechead__lede">
+        Ljósleiðarinn tryggir viðskiptavinum hraðan, öruggan og hnökralausan aðgang að
+        tækifærum framtíðarinnar með þéttu neti ljósleiðaraþráða.
+      </p>
+    </header>
+
+    <div class="thread__grid">
+
+      <figure class="thread__macro" data-parallax="0.06">
+        <picture>
+          <source srcset="assets/img/innvidir-keflar.webp" type="image/webp">
+          <img src="assets/img/innvidir-keflar.jpg" width="1100" height="1375"
+               alt="Nærmynd af upprúlluðum bleikum ídráttarrörum Ljósleiðarans við trékefli." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="cap">Ídráttarrör og kefli — efnið sem netið er byggt úr.</figcaption>
+      </figure>
+
+      <div class="thread__body">
+        <p class="thread__big">
+          Glerþráður á við mannshár. Ljósið fer í gegn og ber með sér allt sem heimilið
+          og atvinnulífið þarf — á sama augnabliki.
+        </p>
+
+        <!-- fjórar stundir: ein taug, fjórar afleiðingar -->
+        <ol class="moments">
+          <li class="moment">
+            <p class="label">01 — Streymi</p>
+            <p class="moment__text">
+              Bandbreidd Ljósleiðarans þolir mikinn fjölda tækja í notkun á sama tíma.
+              Þannig er hægt að streyma háskerpumyndböndum í mörg tæki á sama tíma.
+            </p>
+          </li>
+          <li class="moment moment--img">
+            <p class="label">02 — Fjarfundir</p>
+            <p class="moment__text">
+              Tenging við Ljósleiðarann eykur gæði fjarfunda og myndsímtala.
+            </p>
+            <figure class="moment__figure">
+              <picture>
+                <source srcset="assets/img/moguleikar-folk.webp" type="image/webp">
+                <img src="assets/img/moguleikar-folk.jpg" width="1100" height="1375"
+                     alt="Fólk í samtali á viðburði á vegum Ljósleiðarans." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+          </li>
+          <li class="moment moment--img">
+            <p class="label">03 — Netleikir</p>
+            <p class="moment__text">
+              Hraði og snerpa bætir afköst í netleikjum, leitarvöfrum og almennri netnotkun.
+            </p>
+            <figure class="moment__figure">
+              <picture>
+                <source srcset="assets/img/moguleikar-spila.webp" type="image/webp">
+                <img src="assets/img/moguleikar-spila.jpg" width="1400" height="934"
+                     alt="Ljósleiðaradeildin — efsta deild Counter-Strike á Íslandi." loading="lazy" decoding="async">
+              </picture>
+            </figure>
+          </li>
+          <li class="moment">
+            <p class="label">04 — Heimilið tengt</p>
+            <p class="moment__text">
+              Með Ljósleiðaranum má fá sjónvarp í skarpari myndgæðum með möguleika á fjölda
+              myndlykla. Einnig er í boði að tengja heimasímann, bæði fyrir símtöl og öryggiskerfi.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════ 03 — TÍU GÍG ════════════════════════════════ -->
+<section class="tiugig" id="tiugig" data-fibre-scene>
+  <div class="tiugig__fibre" data-fibre="tiugig" aria-hidden="true"></div>
+
+  <div class="wrap tiugig__in">
+    <p class="label label--light">03 — TÍU GÍG</p>
+
+    <h2 class="glasstype" data-refract data-refract-strength="6">
+      <span class="refract-source">TÍU<br>GÍG</span>
+    </h2>
+
+    <div class="tiugig__cols">
+      <div class="tiugig__col">
+        <p class="tiugig__lede">
+          Hámarkshraði í boði um Ljósleiðarann er 10 gígabitar — var áður 1 gígabiti.
+          Öllum þeim sem geta tengst Ljósleiðaranum gefst tækifæri á að tífalda hraða sinn,
+          hjá öllum fjarskiptafélögum á öllu þjónustusvæði Ljósleiðarans.
+        </p>
+        <p class="tiugig__spec"><span class="num">10.000</span> <span class="unit">Mb</span></p>
+      </div>
+
+      <div class="tiugig__col">
+        <blockquote class="quote">
+          <p>„Við vorum fyrsta fyrirtækið sem bauð upp á 1 gígabita hraða og nú ætlum við að bjóða
+          öllum þeim sem geta tengst okkar ljósleiðara upp á 10 gígabita hámarkshraða.“</p>
+          <footer>Dagný Jóhannesdóttir, framkvæmdastjóri Ljósleiðarans</footer>
+        </blockquote>
+        <p class="tiugig__order">
+          Til þess að panta TÍU GÍG hefur þú samband við þitt fjarskiptafyrirtæki.
+        </p>
+        <a class="btn btn--ghost" href="https://www.ljosleidarinn.is/tiu-gig/">
+          <span>Nánar um TÍU GÍG</span>
+          <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- hraði = viðbragð, ekki hraðamælir: skiptin gerast samstundis -->
+    <ul class="instant" data-instant>
+      <li><button type="button" data-instant-key="a" aria-pressed="true">Heimili</button></li>
+      <li><button type="button" data-instant-key="b" aria-pressed="false">Fyrirtæki</button></li>
+      <li><button type="button" data-instant-key="c" aria-pressed="false">Þéttbýli</button></li>
+      <li><button type="button" data-instant-key="d" aria-pressed="false">Opið net</button></li>
+    </ul>
+    <p class="instant__out" data-instant-out aria-live="polite">
+      Hágæðasamband fyrir heimili — hraður, öruggur og hnökralaus aðgangur að netinu.
+    </p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ 04 — MÖGULEIKARNIR ═══════════════════════════ -->
+<section class="poss" id="moguleikarnir">
+  <div class="wrap">
+    <header class="sechead sechead--split">
+      <div>
+        <p class="label">04 — Möguleikarnir</p>
+        <h2 class="sechead__title">Ein tenging.<br>Endalausir möguleikar.</h2>
+      </div>
+      <p class="sechead__lede">
+        Við tökum þátt í að vefa framtíðina. Enginn veit nákvæmlega hvernig hún verður.
+        Nema að hún verður með ólíkindum.
+      </p>
+    </header>
+
+    <div class="poss__grid" data-poss>
+      <!-- eitt gluggabil: ljósið breytist, þráðurinn er sá sami -->
+      <div class="poss__window" data-poss-window>
+        <div class="poss__glass" data-fibre="poss" aria-hidden="true"></div>
+        <p class="poss__caption" id="poss-caption" data-poss-caption aria-live="polite">Nútímalegur hugbúnaður í skýjum, flutningur gagna og stafræn þjónusta.</p>
+      </div>
+
+      <ul class="poss__words" aria-label="Möguleikar">
+        <li><button type="button" aria-pressed="true"  aria-describedby="poss-caption" data-poss-word="vinna">Vinna</button></li>
+        <li><button type="button" aria-pressed="false" aria-describedby="poss-caption" data-poss-word="spila">Spila</button></li>
+        <li><button type="button" aria-pressed="false" aria-describedby="poss-caption" data-poss-word="horfa">Horfa</button></li>
+        <li><button type="button" aria-pressed="false" aria-describedby="poss-caption" data-poss-word="tengjast">Tengjast</button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ 05 — HEIMILI / FYRIRTÆKI ══════════════════════ -->
+<section class="ctx" id="heimili-fyrirtaeki" data-ctx>
+  <div class="wrap">
+    <div class="ctx__switch" role="tablist" aria-label="Heimili eða fyrirtæki">
+      <button role="tab" type="button" id="t-heimili"   aria-selected="true"  aria-controls="p-heimili"   data-ctx-tab="heimili">Heimili</button>
+      <button role="tab" type="button" id="t-fyrirtaeki" aria-selected="false" aria-controls="p-fyrirtaeki" data-ctx-tab="fyrirtaeki">Fyrirtæki</button>
+      <span class="ctx__ind" aria-hidden="true"></span>
+    </div>
+
+    <div class="ctx__stage" data-ctx-stage>
+
+      <div class="ctx__panel is-on" role="tabpanel" id="p-heimili" aria-labelledby="t-heimili" data-ctx-panel="heimili">
+        <div class="ctx__lens" data-fibre="ctx-heimili" data-lens-cap="Heimili — ein heimsókn, allt tengt" aria-hidden="true"></div>
+        <div class="ctx__text">
+          <p class="label">Heimili</p>
+          <h3 class="ctx__title">Hágæðasamband<br>fyrir heimili</h3>
+          <p class="ctx__lede">
+            Með þéttu neti ljósleiðaraþráða tryggjum við að þú hafir aðgang að hröðum,
+            öruggum og hnökralausum aðgangi að stafrænum innviðum Ljósleiðarans.
+          </p>
+          <p class="label label--sub">Ein heimsókn</p>
+          <ol class="steps">
+            <li>Þú byrjar á að panta gæðasamband Ljósleiðarans.</li>
+            <li>Við höfum samband og finnum hentugan tíma fyrir uppsetningu.</li>
+            <li>Mætum stundvíslega heim til þín og setjum upp ljósleiðarabox.</li>
+            <li>Tengjum netbeini, myndlykil og heimasíma við boxið.</li>
+            <li>Komum öllum þráðlausum tækjum heimilisins í netsamband.</li>
+          </ol>
+          <p class="ctx__tag">Allt þetta í einni heimsókn, og allt tengt.</p>
+          <a class="btn btn--pink" href="https://www.ljosleidarinn.is/heimili/">
+            <span>Heimili</span>
+            <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="ctx__panel" role="tabpanel" id="p-fyrirtaeki" aria-labelledby="t-fyrirtaeki" data-ctx-panel="fyrirtaeki" hidden>
+        <div class="ctx__lens" data-fibre="ctx-fyrirtaeki" data-lens-cap="Fyrirtæki — 50 til 10.000 Mb" aria-hidden="true"></div>
+        <div class="ctx__text">
+          <p class="label">Fyrirtæki</p>
+          <h3 class="ctx__title">Ljósleiðarinn<br>til fyrirtækja</h3>
+          <p class="ctx__lede">
+            Ljósleiðarinn hentar fyrirtækjum sem treysta á:
+          </p>
+          <ul class="reliance">
+            <li>Góð samskipti við viðskiptavini og birgja</li>
+            <li>Nútímalegan hugbúnað í skýjum</li>
+            <li>Vefverslun</li>
+            <li>Flutning gagna</li>
+            <li>Stafræna þjónustu</li>
+            <li>Öryggisvöktun um netið</li>
+          </ul>
+          <p class="label label--sub">Hentar stórum sem smáum</p>
+          <ol class="steps steps--flat">
+            <li>Hraði frá 50 og upp í 10.000 megabita eftir þörfum</li>
+            <li>Stöðugur uppitími sambands</li>
+            <li>Snarpur svartími</li>
+            <li>Tengingar við gagnaver</li>
+          </ol>
+          <a class="btn btn--pink" href="https://www.ljosleidarinn.is/fyrirtaeki/">
+            <span>Fyrirtæki</span>
+            <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════ 06 — INNVIÐIRNIR ════════════════════════════ -->
+<section class="infra" id="innvidirnir">
+  <div class="wrap">
+    <header class="sechead sechead--split">
+      <div>
+        <p class="label">06 — Innviðirnir</p>
+        <h2 class="sechead__title">Innviðir<br>framtíðarinnar.</h2>
+      </div>
+      <p class="sechead__lede">
+        Ljósleiðarinn ehf. annast rekstur og uppbyggingu Ljósleiðarans. Netið er lagt í jörð,
+        yfir ár og í gegnum hraun — og það er hluti af Íslandi.
+      </p>
+    </header>
+  </div>
+
+  <figure class="infra__hero">
+    <picture>
+      <source srcset="assets/img/innvidir-plogur.webp" type="image/webp">
+      <img src="assets/img/innvidir-plogur.jpg" width="1280" height="720"
+           alt="Loftmynd af plógi sem leggur bleikt ídráttarrör Ljósleiðarans í mosavaxið land." loading="lazy" decoding="async">
+    </picture>
+    <figcaption class="cap wrap">Plógur leggur ídráttarrör — netið er lagt í landið sjálft.</figcaption>
+  </figure>
+
+  <div class="wrap">
+    <div class="infra__strip">
+      <figure>
+        <picture>
+          <source srcset="assets/img/innvidir-a.webp" type="image/webp">
+          <img src="assets/img/innvidir-a.jpg" width="1400" height="933"
+               alt="Vinnuvél með keflum af ídráttarröri fer yfir á." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="cap">Yfir ána.</figcaption>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="assets/img/innvidir-vel.webp" type="image/webp">
+          <img src="assets/img/innvidir-vel.jpg" width="1600" height="1067"
+               alt="Grafa og plógvél með bleiku kefli við lagningu ljósleiðara." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="cap">Framkvæmdir á þjónustusvæðinu.</figcaption>
+      </figure>
+      <figure>
+        <picture>
+          <source srcset="assets/img/innvidir-land.webp" type="image/webp">
+          <img src="assets/img/innvidir-land.jpg" width="1800" height="1012"
+               alt="Bifreið Ljósleiðarans og vinnuvél á vegslóða í íslensku hrauni." loading="lazy" decoding="async">
+        </picture>
+        <figcaption class="cap">Þjónusta alla leið.</figcaption>
+      </figure>
+    </div>
+
+    <!-- OPIÐ NET -->
+    <div class="opennet">
+      <div class="opennet__text">
+        <p class="label">Opið net</p>
+        <h3 class="opennet__title">Einir innviðir.<br>Mörg fjarskiptafélög.</h3>
+        <p>
+          Ljósleiðarinn er opið net og stendur öllum fjarskiptafélögum til boða að veita
+          þjónustu sína um Ljósleiðarann. Þú velur þjónustuaðila — við sjáum um þráðinn.
+        </p>
+        <a class="link-more" href="https://www.ljosleidarinn.is/starfsemi-og-skipulag/">
+          <span>Starfsemi og skipulag</span>
+          <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </a>
+      </div>
+      <div class="opennet__vis" data-opennet aria-hidden="true"></div>
+    </div>
+
+    <!-- UMFANG -->
+    <div class="scale">
+      <div class="scale__text">
+        <p class="label">Umfang</p>
+        <p class="scale__num">yfir<br><strong>100.000</strong><br>heimili</p>
+        <p class="scale__sub">
+          Ísland er leiðandi í nýtingu ljósleiðara í Evrópu en yfir 100.000 íslensk heimili
+          geta nýtt sér þjónustuna.
+        </p>
+      </div>
+      <figure class="scale__fig" data-parallax="0.05">
+        <picture>
+          <source srcset="assets/img/ljosleidarinn-fani.webp" type="image/webp">
+          <img src="assets/img/ljosleidarinn-fani.jpg" width="1400" height="933"
+               alt="Fáni Ljósleiðarans blaktir yfir íslensku landslagi." loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </div>
+
+    <!-- ÞJÓNUSTUSVÆÐI -->
+    <div class="area">
+      <div class="area__head">
+        <p class="label">Þjónustusvæði</p>
+        <p class="area__lede">
+          Þjónustusvæði Ljósleiðarans nær til íbúa á höfuðborgarsvæðinu og í eftirtöldum
+          byggðum. Unnið er að því að tengja enn fleiri heimili og fyrirtæki.
+        </p>
+      </div>
+      <ul class="area__list">
+        <li>Höfuðborgarsvæðið</li><li>Akranes</li><li>Borgarnes</li><li>Eyrarbakki</li>
+        <li>Grindavík</li><li>Hella</li><li>Hvanneyri</li><li>Hveragerði</li>
+        <li>Hvolsvöllur</li><li>Reykjanesbær</li><li>Selfoss</li><li>Stokkseyri</li>
+        <li>Vík</li><li>Vogar</li><li>Þorlákshöfn</li><li>Ölfus</li>
+      </ul>
+    </div>
+
+    <!-- EITT SÖGULEGT AUGNABLIK -->
+    <div class="story">
+      <p class="label">Sagan</p>
+      <p class="story__line">
+        <span class="story__from">Gagnaveita Reykjavíkur, 2007</span>
+        <span class="story__arrow" aria-hidden="true"></span>
+        <span class="story__to">TÍU GÍG</span>
+      </p>
+      <p class="story__text">
+        Ljósleiðarinn ehf. er fjarskiptafélag, stofnað sem Gagnaveita Reykjavíkur árið 2007
+        og er eitt af dótturfélögum Orkuveitunnar. Á þeim tíma fór hámarkshraði heimilanna
+        úr megabitum í tíu gígabita.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ FRÉTTIR + SENDU OKKUR LÍNU ══════════════════════ -->
+<section class="news" id="frettir">
+  <div class="wrap news__in">
+    <article class="news__story">
+      <p class="label">Frétt</p>
+      <a class="news__link" href="https://www.ljosleidarinn.is/frettir/ljosleidarinn-afram-adalstyrktaradili-ljosleidaradeildarinnar/">
+        <figure class="news__fig">
+          <picture>
+            <source srcset="assets/img/frett-ljosleidaradeildin.webp" type="image/webp">
+            <img src="assets/img/frett-ljosleidaradeildin.jpg" width="770" height="513"
+                 alt="Fulltrúar Ljósleiðarans og Rafíþróttasambands Íslands." loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <p class="news__date"><time datetime="2026-06-22">22.06.2026</time></p>
+        <h2 class="news__title">Ljósleiðarinn áfram aðalstyrktaraðili Ljósleiðaradeildarinnar</h2>
+      </a>
+      <p class="news__excerpt">
+        Ljósleiðarinn og Rafíþróttasamband Íslands (RÍSÍ) hafa framlengt samstarfssamning sinn
+        um áframhaldandi stuðning við efstu deild Counter-Strike á Íslandi.
+      </p>
+      <a class="link-more" href="https://www.ljosleidarinn.is/frettir/">
+        <span>Sjá allar fréttir</span>
+        <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+    </article>
+
+    <aside class="linan">
+      <p class="label">Sendu okkur línu</p>
+      <p class="linan__text">
+        Viðskiptavinurinn er alltaf í fyrsta sæti hjá okkur og við leggjum ríka áherslu á
+        gæðasamskipti og hnökralausa upplifun viðskiptavina okkar. Hér getur þú komið á
+        framfæri því sem þér liggur á hjarta, hvort sem það er hrós eða ábending um það
+        sem þér finnst að betur mætti fara.
+      </p>
+      <a class="link-more" href="https://www.ljosleidarinn.is/senda-abendingu-hros-eda-kvortun/">
+        <span>Senda ábendingu, hrós eða kvörtun</span>
+        <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+      </a>
+    </aside>
+  </div>
+</section>
+
+<!-- ════════════════════════ 07 — GET ÉG TENGST? ════════════════════════ -->
+<section class="final" id="tengst" data-fibre-scene>
+  <div class="final__fibre" data-fibre="final" aria-hidden="true"></div>
+
+  <div class="wrap final__in">
+    <p class="label">07 — Tengingin</p>
+
+    <form class="check check--big" id="tengst-final" data-check novalidate>
+      <h2 class="final__title"><label for="heimilisfang-final">Get ég tengst?</label></h2>
+      <div class="check__row">
+        <div class="check__field">
+          <input
+            class="check__input"
+            id="heimilisfang-final"
+            name="heimilisfang"
+            type="text"
+            autocomplete="street-address"
+            spellcheck="false"
+            placeholder="Sláðu inn götuheiti í nefnifalli og húsnúmer"
+            aria-describedby="tengst-final-svar">
+          <span class="check__line" aria-hidden="true"><i></i></span>
+        </div>
+        <button class="btn btn--pink check__btn" type="submit">
+          <span>Athuga</span>
+          <svg class="btn__arrow" viewBox="0 0 16 10" aria-hidden="true"><path d="M11 1l4 4-4 4M15 5H0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </button>
+      </div>
+      <p class="check__note" id="tengst-final-svar" role="status" data-check-note></p>
+    </form>
+
+    <ul class="final__contact">
+      <li><span class="label">Sími</span><a href="tel:+3545167777">516 7777</a></li>
+      <li><span class="label">Netfang</span><a href="mailto:ljosleidarinn@ljosleidarinn.is">ljosleidarinn@ljosleidarinn.is</a></li>
+      <li><span class="label">Þjónustuvefur</span><a href="https://thjonustuvefur.ljosleidarinn.is/">Innskráning</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════ FÓTUR ══════════════════════════════════ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <a class="foot__logo" href="/" aria-label="Ljósleiðarinn — forsíða">
+        <img src="assets/img/logo-ljosleidarinn-white.png" alt="Ljósleiðarinn" width="760" height="120" loading="lazy">
+      </a>
+      <p class="foot__claim">Ljósleiðarinn gerir allt mögulegt mögulegt!</p>
+    </div>
+
+    <div class="foot__cols">
+      <nav class="foot__col" aria-labelledby="f-fram">
+        <p class="label label--light" id="f-fram">Framkvæmdir</p>
+        <ul>
+          <li><a href="https://www.ljosleidarinn.is/ertu-ad-byggja/">Ertu að byggja?</a></li>
+          <li><a href="https://www.ljosleidarinn.is/ertu-i-framkvaemdum/">Ertu í framkvæmdum?</a></li>
+          <li><a href="https://www.ljosleidarinn.is/lagnateikningar/">Lagnateikningar</a></li>
+          <li><a href="https://www.ljosleidarinn.is/tilkynna-slit/">Tilkynna slit</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot__col" aria-labelledby="f-thj">
+        <p class="label label--light" id="f-thj">Þjónusta</p>
+        <ul>
+          <li><a href="https://www.ljosleidarinn.is/eg-vil-tengjast/">Ég vil tengjast</a></li>
+          <li><a href="https://www.ljosleidarinn.is/heimili/">Heimili</a></li>
+          <li><a href="https://www.ljosleidarinn.is/fyrirtaeki/">Fyrirtæki</a></li>
+          <li><a href="https://www.ljosleidarinn.is/tiu-gig/">TÍU GÍG</a></li>
+          <li><a href="https://www.ljosleidarinn.is/thettbyli/">Þéttbýli</a></li>
+          <li><a href="https://www.ljosleidarinn.is/spurt-og-svarad/">Spurt &amp; svarað</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot__col" aria-labelledby="f-ll">
+        <p class="label label--light" id="f-ll">Ljósleiðarinn</p>
+        <ul>
+          <li><a href="https://www.ljosleidarinn.is/starfsemi-og-skipulag/">Starfsemi og skipulag</a></li>
+          <li><a href="https://www.ljosleidarinn.is/vinnustadurinn/">Vinnustaðurinn</a></li>
+          <li><a href="https://www.ljosleidarinn.is/frettir/">Fréttir</a></li>
+          <li><a href="https://www.ljosleidarinn.is/markadsefni/">Markaðsefni</a></li>
+          <li><a href="https://www.ljosleidarinn.is/fjarmal/">Fjármál</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot__col foot__col--contact">
+        <p class="label label--light">Hafðu samband</p>
+        <address>
+          Ljósleiðarinn<br>
+          Bæjarhálsi 1<br>
+          110 Reykjavík
+        </address>
+        <p>
+          <a href="tel:+3545167777">516 7777</a><br>
+          <a href="mailto:ljosleidarinn@ljosleidarinn.is">ljosleidarinn@ljosleidarinn.is</a><br>
+          <span class="dim">Opnunartími 9–16 virka daga</span>
+        </p>
+        <p class="dim">Kt: 691206-3780 · Vsk-númer: 92878</p>
+        <p><a href="https://www.ljosleidarinn.is/neydartilvik-utan-opnunartima/">Neyðartilvik utan opnunartíma</a></p>
+      </div>
+    </div>
+
+    <div class="foot__bottom">
+      <ul class="foot__legal">
+        <li><a href="https://www.ljosleidarinn.is/skilmalar/">Skilmálar</a></li>
+        <li><a href="https://www.ljosleidarinn.is/verdskra/">Verðskrá</a></li>
+        <li><a href="https://www.ljosleidarinn.is/um-vinnslu-personuupplysinga/">Um vinnslu persónuupplýsinga</a></li>
+        <li><a href="https://thjonustuvefur.ljosleidarinn.is/">Þjónustuvefur</a></li>
+        <li><a href="https://www.ljosleidarinn.is/en/" hreflang="en">EN</a></li>
+      </ul>
+      <p class="foot__note">
+        Hugmyndaútfærsla að forsíðu. Ekki opinber vefur Ljósleiðarans — texti, myndefni og
+        merki eru í eigu Ljósleiðarans ehf.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/ljosleidarinn.js" defer></script>
+</body>
+</html>
